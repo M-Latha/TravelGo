@@ -1,0 +1,215 @@
+/* ---------- GENERAL ---------- */
+
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin:0;
+    background:#f6f3ff;
+    color:#2d2d2d;
+}
+
+/* ---------- NAVBAR ---------- */
+
+nav{
+    background:#ffffff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+nav a{
+    text-decoration:none;
+    font-weight:600;
+    color:#4b3f72;
+    font-size:16px;
+}
+
+nav a:hover{
+    color:#7a5cff;
+}
+
+/* ---------- HEADINGS ---------- */
+
+h1{
+    text-align:center;
+    margin-top:35px;
+    color:#3b2f63;
+}
+
+h2{
+    color:#3b2f63;
+}
+
+/* ---------- HOME HERO ---------- */
+
+.hero{
+    text-align:center;
+    margin-top:120px;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#555;
+}
+
+/* ---------- BUTTONS ---------- */
+
+button{
+    background:#7a5cff;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button:hover{
+    background:#5d44d6;
+}
+
+.btn{
+    background:#7a5cff;
+    padding:12px 22px;
+    border-radius:6px;
+    color:white;
+    text-decoration:none;
+}
+
+/* ---------- FORM BOX ---------- */
+
+.form-box{
+    width:380px;
+    margin:70px auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* ---------- INPUT FIELDS ---------- */
+
+input{
+    width:100%;
+    padding:11px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:6px;
+    font-size:14px;
+}
+
+/* ---------- TRAVEL PACKAGES ---------- */
+
+.packages{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin:40px;
+}
+
+.card{
+    width:240px;
+    background:white;
+    border-radius:12px;
+    padding:22px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#555;
+}
+
+/* ---------- BOOKINGS TABLE ---------- */
+
+.booking-table{
+    width:80%;
+    margin:40px auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.booking-table th{
+    background:#7a5cff;
+    color:white;
+    padding:12px;
+}
+
+.booking-table td{
+    padding:10px;
+    border-bottom:1px solid #eee;
+}
+
+.booking-table tr:hover{
+    background:#f6f3ff;
+}
+
+/* ---------- CONFIRMATION PAGE ---------- */
+
+.container{
+    width:420px;
+    margin:110px auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);
+}
+
+.success-icon{
+    font-size:55px;
+    color:#7a5cff;
+}
+
+.booking-info{
+    background:#f3efff;
+    padding:15px;
+    border-radius:8px;
+    margin:20px 0;
+}
+
+.btn-home{
+    background:#7a5cff;
+    padding:10px 20px;
+    border-radius:6px;
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.btn-home:hover{
+    background:#5d44d6;
+}
+
+/* ---------- LINKS ---------- */
+
+a{
+    color:#7a5cff;
+}
+
+a:hover{
+    text-decoration:underline;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Bookings</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<nav>
+<a href="/clear_bookings">Clear All Bookings</a>
+<a href="/">Home</a>
+</nav>
+
+<h1>All Travel Bookings</h1>
+
+<table class="booking-table">
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Place</th>
+<th>Date</th>
+<th>People</th>
+</tr>
+
+{% for b in bookings %}
+
+<tr>
+<td>{{ b.name }}</td>
+<td>{{ b.email }}</td>
+<td>{{ b.phone }}</td>
+<td>{{ b.place }}</td>
+<td>{{ b.date }}</td>
+<td>{{ b.people }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

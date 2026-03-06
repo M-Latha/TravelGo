@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Search Travel</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Search Travel</h2>
+
+<form method="POST">
+
+<select name="type">
+
+<option value="bus">Bus</option>
+<option value="hotel">Hotel</option>
+<option value="flight">Flight</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Search</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
